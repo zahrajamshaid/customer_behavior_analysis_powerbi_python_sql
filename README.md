@@ -96,7 +96,7 @@ This project is ideal for:
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/customer-behavior-data-analysis.git
+git clone https://github.com/zahrajamshaid/customer_behavior_analysis_powerbi_python_sql.git
 cd customer-behavior-data-analysis
 ```
 
@@ -115,7 +115,7 @@ Open **Customer_Shopping_Behavior_Analysis.ipynb** to:
 * Execute queries from:
 
 ```sql
-customer_behavior_sql_queries.sql
+customer_analysis.sql
 ```
 
 ### 4️⃣ Power BI Dashboard
